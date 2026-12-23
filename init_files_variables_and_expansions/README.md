@@ -8,3 +8,9 @@
 - 6-create_local_variable: Creates the shell variable BEST with value School.
 - 7-create_global_variable: Exports BEST with value School.
 - 8-true_knowledge: Adds 128 to TRUEKNOWLEDGE and prints the result.
+- 9-divide_and_rule: Prints POWER divided by DIVIDE using integer arithmetic.
+- 10-love_exponent_breath: Prints BREATH raised to the power LOVE.
+- 11-binary_to_decimal: Converts BINARY from base two to decimal.
+- 12-combinations: Prints sorted lowercase letter pairs except oo.
+- 13-print_float: Prints NUM with two decimal places.
+- 14-decimal_to_hexadecimal: Converts DECIMAL to lowercase hexadecimal.
