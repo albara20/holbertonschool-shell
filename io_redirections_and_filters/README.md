@@ -1,0 +1,18 @@
+# Shell I/O Redirections and Filters
+- 0-hello_world: Prints Hello, World followed by a newline.
+- 1-confused_smiley: Displays a confused smiley.
+- 2-hellofile: Displays /etc/passwd.
+- 3-twofiles: Displays /etc/passwd followed by /etc/hosts.
+- 4-lastlines: Displays the last ten lines of /etc/passwd.
+- 5-firstlines: Displays the first ten lines of /etc/passwd.
+- 6-third_line: Displays the third line of iacta.
+- 7-file: Creates the specially named file containing Best School.
+- 8-cwd_state: Saves the current directory listing to ls_cwd_content.
+- 9-duplicate_last_line: Duplicates the last line of iacta.
+- 10-no_more_js: Deletes regular JavaScript files recursively.
+- 11-directories: Counts subdirectories, including hidden directories.
+- 12-newest_files: Displays the ten newest directory entries.
+- 13-unique: Prints sorted words that appear exactly once.
+- 14-findthatword: Displays lines containing root in /etc/passwd.
+- 15-countthatword: Counts lines containing bin in /etc/passwd.
+- 16-whatsnext: Displays root matching lines and three following lines.
