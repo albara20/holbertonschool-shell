@@ -6,3 +6,13 @@
 - 4-empty: Creates an empty file named hello.
 - 5-execute: Adds execute permission for the owner of hello.
 - 6-multiple_permissions: Adds owner and group execute permissions and others read permission.
+- 7-everybody: Adds execute permission for everyone to hello.
+- 8-James_Bond: Gives only other users full permissions on hello.
+- 9-John_Doe: Sets hello permissions to 753.
+- 10-mirror_permissions: Copies permissions from olleh to hello.
+- 11-directories_permissions: Adds execute permission for everyone to directories.
+- 12-directory_permissions: Creates my_dir with permissions 751.
+- 13-change_group: Changes the group of hello to school.
+- 14-change_owner_and_group: Changes ownership to vincent and group to staff.
+- 15-symbolic_link_permissions: Changes symbolic link ownership to vincent and staff.
+- 16-if_only: Changes hello owner to vincent only when owned by guillaume.
