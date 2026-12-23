@@ -16,3 +16,9 @@
 - 14-findthatword: Displays lines containing root in /etc/passwd.
 - 15-countthatword: Counts lines containing bin in /etc/passwd.
 - 16-whatsnext: Displays root matching lines and three following lines.
+- 17-hidethisword: Displays lines in /etc/passwd that do not contain bin.
+- 18-letteronly: Displays sshd_config lines starting with an uppercase or lowercase letter.
+- 19-AZ: Replaces A with Z and c with e.
+- 20-hiago: Removes lowercase and uppercase C from input.
+- 21-reverse: Reverses each input line.
+- 22-users_and_homes: Lists usernames and home directories sorted by username.
